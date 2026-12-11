@@ -23,4 +23,4 @@
 - Industrial Automation
 - Robotics and Control Engineering
 
-🎯 **Career Goal:** Become a Control Engineer.
+🎯 **Career Goal:** Aspiring Control Engineer, focused on developing skills in industrial automation, PLC systems, and robotics.
