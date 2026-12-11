@@ -14,12 +14,12 @@
 🛠️ **Tools & Technologies:**
 - Siemens TIA Portal V19
 - Allen-Bradley (Rockwell Automation)
-- FANUC Robotics
+- Fanuc Teach Pendant Robotics
   
 - ### ⚙️ Areas of Interest
 - PLC Programming
 - SCADA Systems
-- Industrial Control Systems (ICS)
+- Industrial Control Systems
 - Industrial Automation
 - Robotics and Control Engineering
 
