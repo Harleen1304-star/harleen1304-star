@@ -16,7 +16,7 @@
 - Allen-Bradley (Rockwell Automation)
 - Fanuc Teach Pendant Robotics
   
-- ### ⚙️ Areas of Interest
+⚙️ **Areas of Interest:**
 - PLC Programming
 - SCADA Systems
 - Industrial Control Systems
