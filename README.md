@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Harleen Kaur 👋
 
-<!--
-**Harleen1304-star/harleen1304-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **IoT Student at Sinclair Community College**
 
-Here are some ideas to get you started:
+🤖 Interested in Industrial Automation, Control Systems, and the Internet of Things (IoT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 **Currently Learning:**
+- PLC Programming
+- HMI Development
+- Industrial Networking
+- Electronics and Electrical Wiring
+- FANUC Robotics
+
+🛠️ **Tools & Technologies:**
+- Siemens TIA Portal V19
+- Allen-Bradley (Rockwell Automation)
+- FANUC Robotics
+  
+- ### ⚙️ Areas of Interest
+- PLC Programming
+- SCADA Systems
+- Industrial Control Systems (ICS)
+- Industrial Automation
+- Robotics and Control Engineering
+
+🎯 **Career Goal:** Become a Control Engineer.
